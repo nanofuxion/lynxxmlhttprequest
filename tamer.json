@@ -1,0 +1,10 @@
+{
+    "android": {
+        "moduleClassName": "com.nanofuxion.lynxxmlhttprequest.LynxXMLHttpRequestModule",
+        "sourceDir": "android"
+    },
+    "ios": {
+        "podspecPath": "ios/lynxxmlhttprequest",
+        "moduleClassName": "LynxXMLHttpRequestModule"
+    }
+}
